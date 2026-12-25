@@ -1,0 +1,39 @@
+{
+    "keybind": "Hands up (hold: behind head)",
+    "hint": "**%s** lower hands  \n**Hold** behind your head",
+
+    "style_menu": "Hands up style",
+    "style_help": "Choose how you raise your hands",
+    "style_saved": "Hands up style: %s",
+    "style_unknown": "Unknown style. Choose from: %s",
+
+    "style_calm": "Calm",
+    "style_calm_info": "Relaxed, hands open at shoulder height",
+    "style_nervous": "Nervous",
+    "style_nervous_info": "Frightened, hands guarding your face",
+    "style_surrender": "Surrender",
+    "style_surrender_info": "Hands high and wide, easy to see from far away",
+
+    "vehicle_moving": "Slow down before you raise your hands",
+    "vehicle_flying": "You need both hands to fly",
+    "vehicle_blocked": "You cannot raise your hands in this seat",
+    "behindhead_vehicle": "There is no room for that in here",
+    "weapon_failed": "Your weapon could not be put away",
+    "no_animation": "This pose is not available in your game version",
+
+    "pose_calm": "Calm",
+    "pose_nervous": "Nervous",
+    "pose_surrender": "Surrender",
+    "pose_behindhead": "Behind head",
+    "pose_seated": "Seated",
+
+    "test_help": "Preview every hands up style and pose",
+    "test_help_action": "all, auto, stop, calm, nervous, surrender, behindhead or seated",
+    "test_in_use": "IN USE",
+    "test_fallback": "fallback %d",
+    "test_missing": "NOT IN THIS GAME VERSION",
+    "test_steal": "Robbable through ox_inventory /steal",
+    "test_keys": "Arrows: previous / next - Enter: replay - Backspace: stop",
+    "test_unavailable": "Stand still on foot or sit in a vehicle first",
+    "test_nothing": "Nothing to preview here. Stand on foot for the styles, or sit in a car for seated poses"
+}
